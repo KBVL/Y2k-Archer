@@ -1941,6 +1941,414 @@ name_tw = 0.198437
 name_w = 0.321875
 name_tw = 0.278125
 
+[system."3do".vars]
+name_w = 0.118750
+name_tw = 0.075000
+
+[system."amiga".vars]
+name_w = 0.139063
+name_tw = 0.095312
+
+[system."amigacd32".vars]
+name_w = 0.232813
+name_tw = 0.189062
+
+[system."amstradcpc".vars]
+name_w = 0.250000
+name_tw = 0.206250
+
+[system."arduboy".vars]
+name_w = 0.170313
+name_tw = 0.126562
+
+[system."atari5200".vars]
+name_w = 0.207813
+name_tw = 0.164062
+
+[system."atari7800".vars]
+name_w = 0.209375
+name_tw = 0.165625
+
+[system."atari800".vars]
+name_w = 0.187500
+name_tw = 0.143750
+
+[system."atarijaguar".vars]
+name_w = 0.221875
+name_tw = 0.178125
+
+[system."atarilynx".vars]
+name_w = 0.193750
+name_tw = 0.150000
+
+[system."atarist".vars]
+name_w = 0.168750
+name_tw = 0.125000
+
+[system."atomiswave".vars]
+name_w = 0.225000
+name_tw = 0.181250
+
+[system."bbcmicro".vars]
+name_w = 0.204687
+name_tw = 0.160938
+
+[system."bk".vars]
+name_w = 0.095312
+name_tw = 0.051562
+
+[system."c128".vars]
+name_w = 0.290625
+name_tw = 0.246875
+
+[system."c16".vars]
+name_w = 0.270313
+name_tw = 0.226562
+
+[system."c64".vars]
+name_w = 0.270313
+name_tw = 0.226562
+
+[system."cdi".vars]
+name_w = 0.207813
+name_tw = 0.164062
+
+[system."channelf".vars]
+name_w = 0.189062
+name_tw = 0.145313
+
+[system."chip-8".vars]
+name_w = 0.156250
+name_tw = 0.112500
+
+[system."colecovision".vars]
+name_w = 0.229687
+name_tw = 0.185938
+
+[system."cps1".vars]
+name_w = 0.353125
+name_tw = 0.309375
+
+[system."cps2".vars]
+name_w = 0.381250
+name_tw = 0.337500
+
+[system."cps3".vars]
+name_w = 0.381250
+name_tw = 0.337500
+
+[system."daphne".vars]
+name_w = 0.159375
+name_tw = 0.115625
+
+[system."doom".vars]
+name_w = 0.134375
+name_tw = 0.090625
+
+[system."easyrpg".vars]
+name_w = 0.187500
+name_tw = 0.143750
+
+[system."fbn".vars]
+name_w = 0.245312
+name_tw = 0.201563
+
+[system."fds".vars]
+name_w = 0.362500
+name_tw = 0.318750
+
+[system."gameandwatch".vars]
+name_w = 0.293750
+name_tw = 0.250000
+
+[system."gamecube".vars]
+name_w = 0.207813
+name_tw = 0.164062
+
+[system."gbah".vars]
+name_w = 0.418750
+name_tw = 0.375000
+
+[system."gbav".vars]
+name_w = 0.410938
+name_tw = 0.367188
+
+[system."gbch".vars]
+name_w = 0.370312
+name_tw = 0.326562
+
+[system."gbh".vars]
+name_w = 0.292187
+name_tw = 0.248438
+
+[system."genh".vars]
+name_w = 0.257812
+name_tw = 0.214062
+
+[system."ggh".vars]
+name_w = 0.303125
+name_tw = 0.259375
+
+[system."gp32".vars]
+name_w = 0.137500
+name_tw = 0.093750
+
+[system."idtech".vars]
+name_w = 0.150000
+name_tw = 0.106250
+
+[system."imageviewer".vars]
+name_w = 0.232813
+name_tw = 0.189062
+
+[system."intellivision".vars]
+name_w = 0.198437
+name_tw = 0.154688
+
+[system."ios".vars]
+name_w = 0.101562
+name_tw = 0.057813
+
+[system."j2me".vars]
+name_w = 0.173437
+name_tw = 0.129688
+
+[system."macintosh".vars]
+name_w = 0.200000
+name_tw = 0.156250
+
+[system."megacd".vars]
+name_w = 0.184375
+name_tw = 0.140625
+
+[system."megadrive-japan".vars]
+name_w = 0.301563
+name_tw = 0.257812
+
+[system."megadriveh".vars]
+name_w = 0.304688
+name_tw = 0.260937
+
+[system."megaduck".vars]
+name_w = 0.210938
+name_tw = 0.167187
+
+[system."moto".vars]
+name_w = 0.296875
+name_tw = 0.253125
+
+[system."mplayer".vars]
+name_w = 0.229687
+name_tw = 0.185938
+
+[system."msx".vars]
+name_w = 0.126562
+name_tw = 0.082812
+
+[system."msx2".vars]
+name_w = 0.148438
+name_tw = 0.104688
+
+[system."music".vars]
+name_w = 0.135937
+name_tw = 0.092188
+
+[system."naomi".vars]
+name_w = 0.220312
+name_tw = 0.176563
+
+[system."ndsiware".vars]
+name_w = 0.312500
+name_tw = 0.268750
+
+[system."neocd".vars]
+name_w = 0.225000
+name_tw = 0.181250
+
+[system."nesh".vars]
+name_w = 0.212500
+name_tw = 0.168750
+
+[system."odyssey2".vars]
+name_w = 0.203125
+name_tw = 0.159375
+
+[system."openbor".vars]
+name_w = 0.192188
+name_tw = 0.148438
+
+[system."palm".vars]
+name_w = 0.121875
+name_tw = 0.078125
+
+[system."pc-8800".vars]
+name_w = 0.189062
+name_tw = 0.145313
+
+[system."pc-9800".vars]
+name_w = 0.189062
+name_tw = 0.145313
+
+[system."pc".vars]
+name_w = 0.120313
+name_tw = 0.076563
+
+[system."pcenginecd".vars]
+name_w = 0.245312
+name_tw = 0.201563
+
+[system."pcfx".vars]
+name_w = 0.146875
+name_tw = 0.103125
+
+[system."pet".vars]
+name_w = 0.289062
+name_tw = 0.245312
+
+[system."pokemini".vars]
+name_w = 0.243750
+name_tw = 0.200000
+
+[system."ps2".vars]
+name_w = 0.243750
+name_tw = 0.200000
+
+[system."ps3".vars]
+name_w = 0.243750
+name_tw = 0.200000
+
+[system."pspminis".vars]
+name_w = 0.195312
+name_tw = 0.151562
+
+[system."psvita".vars]
+name_w = 0.157812
+name_tw = 0.114062
+
+[system."satellaview".vars]
+name_w = 0.210938
+name_tw = 0.167187
+
+[system."scv".vars]
+name_w = 0.364063
+name_tw = 0.320312
+
+[system."segamodel3".vars]
+name_w = 0.245312
+name_tw = 0.201563
+
+[system."sg-1000".vars]
+name_w = 0.190625
+name_tw = 0.146875
+
+[system."snesh".vars]
+name_w = 0.365625
+name_tw = 0.321875
+
+[system."snesmsu1".vars]
+name_w = 0.254688
+name_tw = 0.210938
+
+[system."st-v".vars]
+name_w = 0.206250
+name_tw = 0.162500
+
+[system."sufami".vars]
+name_w = 0.245312
+name_tw = 0.201563
+
+[system."supergrafx".vars]
+name_w = 0.214062
+name_tw = 0.170313
+
+[system."supervision".vars]
+name_w = 0.212500
+name_tw = 0.168750
+
+[system."tg16".vars]
+name_w = 0.265625
+name_tw = 0.221875
+
+[system."tg16cd".vars]
+name_w = 0.270313
+name_tw = 0.226562
+
+[system."tic-80".vars]
+name_w = 0.153125
+name_tw = 0.109375
+
+[system."triforce".vars]
+name_w = 0.159375
+name_tw = 0.115625
+
+[system."uzebox".vars]
+name_w = 0.156250
+name_tw = 0.112500
+
+[system."vectrex".vars]
+name_w = 0.164062
+name_tw = 0.120313
+
+[system."vic20".vars]
+name_w = 0.154688
+name_tw = 0.110937
+
+[system."videopac".vars]
+name_w = 0.179688
+name_tw = 0.135937
+
+[system."vircon32".vars]
+name_w = 0.181250
+name_tw = 0.137500
+
+[system."virtualboy".vars]
+name_w = 0.204687
+name_tw = 0.160938
+
+[system."wasm4".vars]
+name_w = 0.193750
+name_tw = 0.150000
+
+[system."wii".vars]
+name_w = 0.095312
+name_tw = 0.051562
+
+[system."wiiu".vars]
+name_w = 0.125000
+name_tw = 0.081250
+
+[system."wiiware".vars]
+name_w = 0.171875
+name_tw = 0.128125
+
+[system."windows".vars]
+name_w = 0.182812
+name_tw = 0.139063
+
+[system."x1".vars]
+name_w = 0.185938
+name_tw = 0.142187
+
+[system."x68000".vars]
+name_w = 0.268750
+name_tw = 0.225000
+
+[system."xbox".vars]
+name_w = 0.125000
+name_tw = 0.081250
+
+[system."zmachine".vars]
+name_w = 0.203125
+name_tw = 0.159375
+
+[system."zx81".vars]
+name_w = 0.137500
+name_tw = 0.093750
+
+[system."zxspectrum".vars]
+name_w = 0.243750
+name_tw = 0.200000
+
 [options.musica]
 name = { en = "Background music", pt_BR = "Música de fundo" }
 default = "ligada"

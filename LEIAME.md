@@ -32,3 +32,6 @@ Row, Full list, Lista detalhada, Lista detalhada invertida, Cinema, Cover grid e
 - Larguras do nome por sistema em `[system."<id>".vars]` no theme.toml (`name_w` e `name_tw`).
 - Seleção de jogo arredondada (images/sel-pill*.png).
 - Nova música de fundo.
+
+## Cartões
+Cartões nos dois menus para os sistemas das definições do ArcherOS (ícone genérico por tipo de aparelho, sem logos de marca).
