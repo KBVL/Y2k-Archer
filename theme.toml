@@ -25,7 +25,7 @@ music = "$musica"
 
 # ---------- Row ----------
 [view.row]
-name = "Row"
+name = { en = "Row" }
 
 [[view.row.systems.el]]
 kind = "image"
@@ -261,7 +261,7 @@ fit_text = "shrink"
 
 # ---------- Full list ----------
 [view.full]
-name = "Full list"
+name = { en = "Full list" }
 
 [[view.full.systems.el]]
 kind = "image"
@@ -1011,7 +1011,7 @@ z = 20
 
 # ---------- Cinema ----------
 [view.cinema]
-name = "Cinema"
+name = { en = "Cinema" }
 
 [[view.cinema.systems.el]]
 kind = "image"
@@ -1256,7 +1256,7 @@ selected = { scale = 1.12, opacity = 1, frame = { image = "images/quadro.png", s
 
 # ---------- Cover grid ----------
 [view.grid]
-name = "Cover grid"
+name = { en = "Cover grid" }
 
 [[view.grid.systems.el]]
 kind = "image"
@@ -1479,7 +1479,7 @@ fit_text = "shrink"
 
 # ---------- TV ----------
 [view.tv]
-name = "TV"
+name = { en = "TV" }
 
 [[view.tv.systems.el]]
 kind = "image"
@@ -1956,7 +1956,7 @@ choices.trilho = { name = { en = "Trilho", pt_BR = "Trilho" } }
 choices.laminas = { name = { en = "Lâminas", pt_BR = "Lâminas" }, vars = { menu = "laminas", trilho = 0, laminas = 1, car_x = 0.703125, car_y = 0.125, car_w = 0.296875, car_h = 0.6125, car_axis = "vertical", car_visible = 7, car_spacing = 0.0875, item_w = 0.212054, item_h = 0.066964, sel_scale = 1.4, margin = 0.029167, s1 = 45, s2 = 2, s3 = 2, s4 = 2 } }
 
 [options.style]
-name = "Style"
+name = { en = "Style" }
 default = "a"
 order = ["a", "b", "c", "d"]
 choices.a = { name = "1 Default" }
