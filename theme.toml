@@ -1,0 +1,1980 @@
+name = "Y2k-Archer"
+default_view = "lista"
+
+background = "$c_background"
+surface = "$c_surface"
+surface_elevated = "$c_surface_elevated"
+border = "$c_border"
+badge = "$c_badge"
+text = "$c_text"
+text_secondary = "$c_text_secondary"
+muted = "$c_muted"
+dim = "$c_dim"
+accent = "$c_accent"
+accent_text = "$c_accent_text"
+accent_text_secondary = "$c_accent_text_secondary"
+scrim = "$c_scrim"
+
+font = "fonts/Michroma-Regular.ttf"
+font_semibold = "fonts/Michroma-Regular.ttf"
+font_bold = "fonts/Michroma-Regular.ttf"
+font_scale = 0.85
+font_hinting = "light"
+background_image = "$wall_games"
+music = "$musica"
+
+# ---------- Row ----------
+[view.row]
+name = "Row"
+
+[[view.row.systems.el]]
+kind = "image"
+src = "$wall"
+fit = "cover"
+
+[[view.row.systems.el]]
+kind = "image"
+src = "images/trilho${skin}.png"
+fit = "stretch"
+opacity = "$trilho"
+z = 2
+
+[[view.row.systems.el]]
+kind = "image"
+src = "images/laminas${skin}.png"
+fit = "stretch"
+opacity = "$laminas"
+z = 2
+
+[[view.row.systems.el]]
+kind = "carousel"
+rect = { x = "$car_x", y = "$car_y", w = "$car_w", h = "$car_h" }
+of = "systems"
+axis = "$car_axis"
+visible = "$car_visible"
+spacing = "$car_spacing"
+loop = true
+repeat = true
+z = 10
+align = "right"
+valign = "bottom"
+item = { image = ["cards/${menu}/${system}.png", "cards/${menu}/${system.name}.png"], text = "${system.name}", font = "regular", size = 0.022917, color = "$ink", tint = "$ink", w = "$item_w", h = "$item_h" }
+selected = { scale = "$sel_scale", tint = "#FFFFFF", color = "#FFFFFF", margins = ["$margin", "$margin"], frame = { image = "images/foco-${menu}${skin}.png", slice = ["$s1", "$s2", "$s3", "$s4"], scale = 1, under = true } }
+
+[[view.row.systems.el]]
+kind = "rect"
+rect = { x = 0.596875, y = 0.022917, w = 0.396875, h = 0.114583 }
+fill = "$name_fill"
+border = "$name_line"
+radius = 0.020833
+opacity = "$trilho"
+z = 15
+
+[[view.row.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.029167, w = 0.4625, h = 0.0625 }
+text = "${system.name}"
+size = 0.047917
+fit_text = "shrink"
+opacity = "$trilho"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.row.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.year} · ${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = false }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.row.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = true }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.row.systems.el]]
+kind = "status"
+rect = { x = 0.6875, y = 0.0125, w = 0.3, h = 0.05 }
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.row.systems.el]]
+kind = "hints"
+rect = { x = 0.028125, y = 0.927083, w = 0.33125, h = 0.05 }
+align = "left"
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.row.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.827083, w = 0.196875, h = 0.070833 }
+text = "${system.count}"
+size = 0.064583
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.row.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.897917, w = 0.196875, h = 0.0375 }
+text = "JOGOS"
+size = 0.022917
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.row.games.el]]
+kind = "image"
+src = "$wall_games"
+fit = "cover"
+
+[[view.row.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.025, w = "$name_w", h = 0.079167 }
+fill = "$panel"
+border = "$line"
+radius = 0.020833
+z = 3
+
+[[view.row.games.el]]
+kind = "text"
+rect = { x = 0.040625, y = 0.029167, w = "$name_tw", h = 0.070833 }
+text = "${system.name}"
+size = 0.035417
+color = "$ink"
+align = "left"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.row.games.el]]
+kind = "status"
+rect = { x = 0.69375, y = 0.029167, w = 0.28125, h = 0.054167 }
+z = 20
+
+[[view.row.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.row.games.el]]
+kind = "hints"
+rect = { x = 0.03125, y = 0.925, w = 0.63125, h = 0.05 }
+align = "left"
+color = "$ink"
+z = 20
+
+[[view.row.games.el]]
+kind = "rect"
+rect = { x = 0.825, y = 0.920833, w = 0.15625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.row.games.el]]
+kind = "text"
+rect = { x = 0.83125, y = 0.922917, w = 0.14375, h = 0.054167 }
+text = "${list.index} / ${list.total}"
+size = 0.029167
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.row.games.el]]
+kind = "rect"
+rect = { x = -0.015625, y = 0.116667, w = 1.03125, h = 0.6 }
+fill = "$panel_soft"
+border = "$line"
+radius = 0.0
+z = 3
+
+[[view.row.games.el]]
+kind = "carousel"
+of = "games"
+axis = "horizontal"
+rect = { x = 0.0, y = 0.120833, w = 1.0, h = 0.591667 }
+visible = 3
+spacing = 0.33
+loop = true
+z = 10
+opacity = 0.75
+item = { image = ["game.cover", "game.screenshot"], text = "${item.name}", font = "regular", size = 0.025, color = "$ink", text_fill = "$nocover", wrap = true, radius = 0.010417, w = 0.28, h = 0.46 }
+selected = { scale = 1.25, opacity = 1, frame = { image = "images/quadro.png", slice = 12, scale = 1, box = 1.0 } }
+
+[[view.row.games.el]]
+kind = "rect"
+rect = { x = 0.15625, y = 0.729167, w = 0.6875, h = 0.154167 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.row.games.el]]
+kind = "text"
+rect = { x = 0.178125, y = 0.741667, w = 0.64375, h = 0.079167 }
+text = "${game.name}"
+size = 0.04375
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.row.games.el]]
+kind = "text"
+rect = { x = 0.178125, y = 0.825, w = 0.64375, h = 0.045833 }
+text = "${game.year}   ${game.players.count|}"
+size = 0.025
+color = "$soft"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+# ---------- Full list ----------
+[view.full]
+name = "Full list"
+
+[[view.full.systems.el]]
+kind = "image"
+src = "$wall"
+fit = "cover"
+
+[[view.full.systems.el]]
+kind = "image"
+src = "images/trilho${skin}.png"
+fit = "stretch"
+opacity = "$trilho"
+z = 2
+
+[[view.full.systems.el]]
+kind = "image"
+src = "images/laminas${skin}.png"
+fit = "stretch"
+opacity = "$laminas"
+z = 2
+
+[[view.full.systems.el]]
+kind = "carousel"
+rect = { x = "$car_x", y = "$car_y", w = "$car_w", h = "$car_h" }
+of = "systems"
+axis = "$car_axis"
+visible = "$car_visible"
+spacing = "$car_spacing"
+loop = true
+repeat = true
+z = 10
+align = "right"
+valign = "bottom"
+item = { image = ["cards/${menu}/${system}.png", "cards/${menu}/${system.name}.png"], text = "${system.name}", font = "regular", size = 0.022917, color = "$ink", tint = "$ink", w = "$item_w", h = "$item_h" }
+selected = { scale = "$sel_scale", tint = "#FFFFFF", color = "#FFFFFF", margins = ["$margin", "$margin"], frame = { image = "images/foco-${menu}${skin}.png", slice = ["$s1", "$s2", "$s3", "$s4"], scale = 1, under = true } }
+
+[[view.full.systems.el]]
+kind = "rect"
+rect = { x = 0.596875, y = 0.022917, w = 0.396875, h = 0.114583 }
+fill = "$name_fill"
+border = "$name_line"
+radius = 0.020833
+opacity = "$trilho"
+z = 15
+
+[[view.full.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.029167, w = 0.4625, h = 0.0625 }
+text = "${system.name}"
+size = 0.047917
+fit_text = "shrink"
+opacity = "$trilho"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.full.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.year} · ${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = false }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.full.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = true }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.full.systems.el]]
+kind = "status"
+rect = { x = 0.6875, y = 0.0125, w = 0.3, h = 0.05 }
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.full.systems.el]]
+kind = "hints"
+rect = { x = 0.028125, y = 0.927083, w = 0.33125, h = 0.05 }
+align = "left"
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.full.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.827083, w = 0.196875, h = 0.070833 }
+text = "${system.count}"
+size = 0.064583
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.full.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.897917, w = 0.196875, h = 0.0375 }
+text = "JOGOS"
+size = 0.022917
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.full.games.el]]
+kind = "image"
+src = "$wall_games"
+fit = "cover"
+
+[[view.full.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.025, w = "$name_w", h = 0.079167 }
+fill = "$panel"
+border = "$line"
+radius = 0.020833
+z = 3
+
+[[view.full.games.el]]
+kind = "text"
+rect = { x = 0.040625, y = 0.029167, w = "$name_tw", h = 0.070833 }
+text = "${system.name}"
+size = 0.035417
+color = "$ink"
+align = "left"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.full.games.el]]
+kind = "status"
+rect = { x = 0.69375, y = 0.029167, w = 0.28125, h = 0.054167 }
+z = 20
+
+[[view.full.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.full.games.el]]
+kind = "hints"
+rect = { x = 0.03125, y = 0.925, w = 0.63125, h = 0.05 }
+align = "left"
+color = "$ink"
+z = 20
+
+[[view.full.games.el]]
+kind = "rect"
+rect = { x = 0.825, y = 0.920833, w = 0.15625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.full.games.el]]
+kind = "text"
+rect = { x = 0.83125, y = 0.922917, w = 0.14375, h = 0.054167 }
+text = "${list.index} / ${list.total}"
+size = 0.029167
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.full.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.125, w = 0.9625, h = 0.775 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.full.games.el]]
+kind = "list"
+rect = { x = 0.034375, y = 0.141667, w = 0.93125, h = 0.741667 }
+row = 0.075
+size = 0.033333
+color = "$ink"
+mark = "pill"
+scroll = "center"
+marquee = true
+cut = true
+z = 10
+selected = { height = 0.083333, fill = "#00000000", color = "#FFFFFF", frame = { image = "images/sel-pill${skin}.png", slice = 18 } }
+
+# ---------- Detailed list ----------
+[view.lista]
+name = { en = "Detailed list", pt_BR = "Lista detalhada", es = "Lista detallada", ru = "Подробный список" }
+
+[[view.lista.systems.el]]
+kind = "image"
+src = "$wall"
+fit = "cover"
+
+[[view.lista.systems.el]]
+kind = "image"
+src = "images/trilho${skin}.png"
+fit = "stretch"
+opacity = "$trilho"
+z = 2
+
+[[view.lista.systems.el]]
+kind = "image"
+src = "images/laminas${skin}.png"
+fit = "stretch"
+opacity = "$laminas"
+z = 2
+
+[[view.lista.systems.el]]
+kind = "carousel"
+rect = { x = "$car_x", y = "$car_y", w = "$car_w", h = "$car_h" }
+of = "systems"
+axis = "$car_axis"
+visible = "$car_visible"
+spacing = "$car_spacing"
+loop = true
+repeat = true
+z = 10
+align = "right"
+valign = "bottom"
+item = { image = ["cards/${menu}/${system}.png", "cards/${menu}/${system.name}.png"], text = "${system.name}", font = "regular", size = 0.022917, color = "$ink", tint = "$ink", w = "$item_w", h = "$item_h" }
+selected = { scale = "$sel_scale", tint = "#FFFFFF", color = "#FFFFFF", margins = ["$margin", "$margin"], frame = { image = "images/foco-${menu}${skin}.png", slice = ["$s1", "$s2", "$s3", "$s4"], scale = 1, under = true } }
+
+[[view.lista.systems.el]]
+kind = "rect"
+rect = { x = 0.596875, y = 0.022917, w = 0.396875, h = 0.114583 }
+fill = "$name_fill"
+border = "$name_line"
+radius = 0.020833
+opacity = "$trilho"
+z = 15
+
+[[view.lista.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.029167, w = 0.4625, h = 0.0625 }
+text = "${system.name}"
+size = 0.047917
+fit_text = "shrink"
+opacity = "$trilho"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.lista.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.year} · ${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = false }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.lista.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = true }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.lista.systems.el]]
+kind = "status"
+rect = { x = 0.6875, y = 0.0125, w = 0.3, h = 0.05 }
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.lista.systems.el]]
+kind = "hints"
+rect = { x = 0.028125, y = 0.927083, w = 0.33125, h = 0.05 }
+align = "left"
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.lista.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.827083, w = 0.196875, h = 0.070833 }
+text = "${system.count}"
+size = 0.064583
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.lista.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.897917, w = 0.196875, h = 0.0375 }
+text = "JOGOS"
+size = 0.022917
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.lista.games.el]]
+kind = "image"
+src = "$wall_games"
+fit = "cover"
+
+[[view.lista.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.025, w = "$name_w", h = 0.079167 }
+fill = "$panel"
+border = "$line"
+radius = 0.020833
+z = 3
+
+[[view.lista.games.el]]
+kind = "text"
+rect = { x = 0.040625, y = 0.029167, w = "$name_tw", h = 0.070833 }
+text = "${system.name}"
+size = 0.035417
+color = "$ink"
+align = "left"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.lista.games.el]]
+kind = "status"
+rect = { x = 0.69375, y = 0.029167, w = 0.28125, h = 0.054167 }
+z = 20
+
+[[view.lista.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.lista.games.el]]
+kind = "hints"
+rect = { x = 0.03125, y = 0.925, w = 0.63125, h = 0.05 }
+align = "left"
+color = "$ink"
+z = 20
+
+[[view.lista.games.el]]
+kind = "rect"
+rect = { x = 0.825, y = 0.920833, w = 0.15625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.lista.games.el]]
+kind = "text"
+rect = { x = 0.83125, y = 0.922917, w = 0.14375, h = 0.054167 }
+text = "${list.index} / ${list.total}"
+size = 0.029167
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.lista.games.el]]
+kind = "rect"
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+rect = { x = 0.018750, y = 0.125000, w = 0.478125, h = 0.775000 }
+
+[[view.lista.games.el]]
+kind = "rect"
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+rect = { x = 0.512500, y = 0.125000, w = 0.468750, h = 0.775000 }
+
+[[view.lista.games.el]]
+kind = "list"
+rect = { x = 0.031250, y = 0.137500, w = 0.453125, h = 0.750000 }
+row = 0.075
+size = 0.033333
+color = "$ink"
+mark = "pill"
+scroll = "center"
+marquee = true
+cut = true
+whole_rows = true
+z = 10
+selected = { height = 0.083333, fill = "#00000000", color = "#FFFFFF", frame = { image = "images/sel-pill${skin}.png", slice = 18 } }
+
+[[view.lista.games.el]]
+kind = "image"
+src = ["game.cover", "game.screenshot"]
+rect = { x = 0.531250, y = 0.145833, w = 0.431250, h = 0.391667 }
+fit = "contain"
+radius = 0.012
+z = 10
+fallback_text = { text = "Sem imagem", size = 0.033333, color = "$soft", align = "center" }
+
+[[view.lista.games.el]]
+kind = "text"
+text = "${game.name}"
+rect = { x = 0.531250, y = 0.545833, w = 0.431250, h = 0.058333 }
+size = 0.037500
+color = "$ink"
+align = "center"
+z = 20
+fit_text = "shrink"
+shrink_min = 0.75
+
+[[view.lista.games.el]]
+kind = "text"
+text = "${game.year}   ${game.players.count|}"
+rect = { x = 0.531250, y = 0.606250, w = 0.431250, h = 0.037500 }
+size = 0.027083
+color = "$soft"
+align = "center"
+z = 20
+fit_text = "shrink"
+
+[[view.lista.games.el]]
+kind = "text"
+text = "${game.genre}"
+rect = { x = 0.531250, y = 0.643750, w = 0.431250, h = 0.037500 }
+size = 0.027083
+color = "$soft"
+align = "center"
+z = 20
+fit_text = "shrink"
+
+[[view.lista.games.el]]
+kind = "rect"
+rect = { x = 0.531250, y = 0.691667, w = 0.431250, h = 0.002083 }
+fill = "$line"
+z = 12
+
+[[view.lista.games.el]]
+kind = "text"
+text = "${game.description}"
+rect = { x = 0.531250, y = 0.704167, w = 0.431250, h = 0.183333 }
+size = 0.027083
+line = 1.25
+color = "$ink"
+wrap = true
+long_text = "roll"
+z = 20
+
+# ---------- Detailed list flipped ----------
+[view.vitrine]
+name = { en = "Detailed list flipped", pt_BR = "Lista detalhada invertida", es = "Lista detallada invertida", ru = "Подробный список (зеркально)" }
+
+[[view.vitrine.systems.el]]
+kind = "image"
+src = "$wall"
+fit = "cover"
+
+[[view.vitrine.systems.el]]
+kind = "image"
+src = "images/trilho${skin}.png"
+fit = "stretch"
+opacity = "$trilho"
+z = 2
+
+[[view.vitrine.systems.el]]
+kind = "image"
+src = "images/laminas${skin}.png"
+fit = "stretch"
+opacity = "$laminas"
+z = 2
+
+[[view.vitrine.systems.el]]
+kind = "carousel"
+rect = { x = "$car_x", y = "$car_y", w = "$car_w", h = "$car_h" }
+of = "systems"
+axis = "$car_axis"
+visible = "$car_visible"
+spacing = "$car_spacing"
+loop = true
+repeat = true
+z = 10
+align = "right"
+valign = "bottom"
+item = { image = ["cards/${menu}/${system}.png", "cards/${menu}/${system.name}.png"], text = "${system.name}", font = "regular", size = 0.022917, color = "$ink", tint = "$ink", w = "$item_w", h = "$item_h" }
+selected = { scale = "$sel_scale", tint = "#FFFFFF", color = "#FFFFFF", margins = ["$margin", "$margin"], frame = { image = "images/foco-${menu}${skin}.png", slice = ["$s1", "$s2", "$s3", "$s4"], scale = 1, under = true } }
+
+[[view.vitrine.systems.el]]
+kind = "rect"
+rect = { x = 0.596875, y = 0.022917, w = 0.396875, h = 0.114583 }
+fill = "$name_fill"
+border = "$name_line"
+radius = 0.020833
+opacity = "$trilho"
+z = 15
+
+[[view.vitrine.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.029167, w = 0.4625, h = 0.0625 }
+text = "${system.name}"
+size = 0.047917
+fit_text = "shrink"
+opacity = "$trilho"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.vitrine.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.year} · ${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = false }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.vitrine.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = true }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.vitrine.systems.el]]
+kind = "status"
+rect = { x = 0.6875, y = 0.0125, w = 0.3, h = 0.05 }
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.vitrine.systems.el]]
+kind = "hints"
+rect = { x = 0.028125, y = 0.927083, w = 0.33125, h = 0.05 }
+align = "left"
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.vitrine.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.827083, w = 0.196875, h = 0.070833 }
+text = "${system.count}"
+size = 0.064583
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.vitrine.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.897917, w = 0.196875, h = 0.0375 }
+text = "JOGOS"
+size = 0.022917
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.vitrine.games.el]]
+kind = "image"
+src = "$wall_games"
+fit = "cover"
+
+[[view.vitrine.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.025, w = "$name_w", h = 0.079167 }
+fill = "$panel"
+border = "$line"
+radius = 0.020833
+z = 3
+
+[[view.vitrine.games.el]]
+kind = "text"
+rect = { x = 0.040625, y = 0.029167, w = "$name_tw", h = 0.070833 }
+text = "${system.name}"
+size = 0.035417
+color = "$ink"
+align = "left"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.vitrine.games.el]]
+kind = "status"
+rect = { x = 0.69375, y = 0.029167, w = 0.28125, h = 0.054167 }
+z = 20
+
+[[view.vitrine.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.vitrine.games.el]]
+kind = "hints"
+rect = { x = 0.03125, y = 0.925, w = 0.63125, h = 0.05 }
+align = "left"
+color = "$ink"
+z = 20
+
+[[view.vitrine.games.el]]
+kind = "rect"
+rect = { x = 0.825, y = 0.920833, w = 0.15625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.vitrine.games.el]]
+kind = "text"
+rect = { x = 0.83125, y = 0.922917, w = 0.14375, h = 0.054167 }
+text = "${list.index} / ${list.total}"
+size = 0.029167
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.vitrine.games.el]]
+kind = "rect"
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+rect = { x = 0.503125, y = 0.125000, w = 0.478125, h = 0.775000 }
+
+[[view.vitrine.games.el]]
+kind = "rect"
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+rect = { x = 0.018750, y = 0.125000, w = 0.468750, h = 0.775000 }
+
+[[view.vitrine.games.el]]
+kind = "list"
+rect = { x = 0.515625, y = 0.137500, w = 0.453125, h = 0.750000 }
+row = 0.075
+size = 0.033333
+color = "$ink"
+mark = "pill"
+scroll = "center"
+marquee = true
+cut = true
+whole_rows = true
+z = 10
+selected = { height = 0.083333, fill = "#00000000", color = "#FFFFFF", frame = { image = "images/sel-pill${skin}.png", slice = 18 } }
+
+[[view.vitrine.games.el]]
+kind = "image"
+src = ["game.cover", "game.screenshot"]
+rect = { x = 0.037500, y = 0.145833, w = 0.431250, h = 0.391667 }
+fit = "contain"
+radius = 0.012
+z = 10
+fallback_text = { text = "Sem imagem", size = 0.033333, color = "$soft", align = "center" }
+
+[[view.vitrine.games.el]]
+kind = "text"
+text = "${game.name}"
+rect = { x = 0.037500, y = 0.545833, w = 0.431250, h = 0.058333 }
+size = 0.037500
+color = "$ink"
+align = "center"
+z = 20
+fit_text = "shrink"
+shrink_min = 0.75
+
+[[view.vitrine.games.el]]
+kind = "text"
+text = "${game.year}   ${game.players.count|}"
+rect = { x = 0.037500, y = 0.606250, w = 0.431250, h = 0.037500 }
+size = 0.027083
+color = "$soft"
+align = "center"
+z = 20
+fit_text = "shrink"
+
+[[view.vitrine.games.el]]
+kind = "text"
+text = "${game.genre}"
+rect = { x = 0.037500, y = 0.643750, w = 0.431250, h = 0.037500 }
+size = 0.027083
+color = "$soft"
+align = "center"
+z = 20
+fit_text = "shrink"
+
+[[view.vitrine.games.el]]
+kind = "rect"
+rect = { x = 0.037500, y = 0.691667, w = 0.431250, h = 0.002083 }
+fill = "$line"
+z = 12
+
+[[view.vitrine.games.el]]
+kind = "text"
+text = "${game.description}"
+rect = { x = 0.037500, y = 0.704167, w = 0.431250, h = 0.183333 }
+size = 0.027083
+line = 1.25
+color = "$ink"
+wrap = true
+long_text = "roll"
+z = 20
+
+# ---------- Cinema ----------
+[view.cinema]
+name = "Cinema"
+
+[[view.cinema.systems.el]]
+kind = "image"
+src = "$wall"
+fit = "cover"
+
+[[view.cinema.systems.el]]
+kind = "image"
+src = "images/trilho${skin}.png"
+fit = "stretch"
+opacity = "$trilho"
+z = 2
+
+[[view.cinema.systems.el]]
+kind = "image"
+src = "images/laminas${skin}.png"
+fit = "stretch"
+opacity = "$laminas"
+z = 2
+
+[[view.cinema.systems.el]]
+kind = "carousel"
+rect = { x = "$car_x", y = "$car_y", w = "$car_w", h = "$car_h" }
+of = "systems"
+axis = "$car_axis"
+visible = "$car_visible"
+spacing = "$car_spacing"
+loop = true
+repeat = true
+z = 10
+align = "right"
+valign = "bottom"
+item = { image = ["cards/${menu}/${system}.png", "cards/${menu}/${system.name}.png"], text = "${system.name}", font = "regular", size = 0.022917, color = "$ink", tint = "$ink", w = "$item_w", h = "$item_h" }
+selected = { scale = "$sel_scale", tint = "#FFFFFF", color = "#FFFFFF", margins = ["$margin", "$margin"], frame = { image = "images/foco-${menu}${skin}.png", slice = ["$s1", "$s2", "$s3", "$s4"], scale = 1, under = true } }
+
+[[view.cinema.systems.el]]
+kind = "rect"
+rect = { x = 0.596875, y = 0.022917, w = 0.396875, h = 0.114583 }
+fill = "$name_fill"
+border = "$name_line"
+radius = 0.020833
+opacity = "$trilho"
+z = 15
+
+[[view.cinema.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.029167, w = 0.4625, h = 0.0625 }
+text = "${system.name}"
+size = 0.047917
+fit_text = "shrink"
+opacity = "$trilho"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.cinema.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.year} · ${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = false }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.cinema.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = true }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.cinema.systems.el]]
+kind = "status"
+rect = { x = 0.6875, y = 0.0125, w = 0.3, h = 0.05 }
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.cinema.systems.el]]
+kind = "hints"
+rect = { x = 0.028125, y = 0.927083, w = 0.33125, h = 0.05 }
+align = "left"
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.cinema.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.827083, w = 0.196875, h = 0.070833 }
+text = "${system.count}"
+size = 0.064583
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.cinema.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.897917, w = 0.196875, h = 0.0375 }
+text = "JOGOS"
+size = 0.022917
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.cinema.games.el]]
+kind = "image"
+src = "$wall_games"
+fit = "cover"
+
+[[view.cinema.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.025, w = "$name_w", h = 0.079167 }
+fill = "$panel"
+border = "$line"
+radius = 0.020833
+z = 3
+
+[[view.cinema.games.el]]
+kind = "text"
+rect = { x = 0.040625, y = 0.029167, w = "$name_tw", h = 0.070833 }
+text = "${system.name}"
+size = 0.035417
+color = "$ink"
+align = "left"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.cinema.games.el]]
+kind = "status"
+rect = { x = 0.69375, y = 0.029167, w = 0.28125, h = 0.054167 }
+z = 20
+
+[[view.cinema.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.cinema.games.el]]
+kind = "hints"
+rect = { x = 0.03125, y = 0.925, w = 0.63125, h = 0.05 }
+align = "left"
+color = "$ink"
+z = 20
+
+[[view.cinema.games.el]]
+kind = "rect"
+rect = { x = 0.825, y = 0.920833, w = 0.15625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.cinema.games.el]]
+kind = "text"
+rect = { x = 0.83125, y = 0.922917, w = 0.14375, h = 0.054167 }
+text = "${list.index} / ${list.total}"
+size = 0.029167
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.cinema.games.el]]
+kind = "rect"
+rect = { x = 0.15, y = 0.116667, w = 0.7, h = 0.5625 }
+fill = "#14285AF2"
+border = "$cine_line"
+radius = 0.029167
+z = 3
+
+[[view.cinema.games.el]]
+kind = "text"
+rect = { x = 0.165625, y = 0.133333, w = 0.66875, h = 0.529167 }
+text = "Sem imagem"
+size = 0.0375
+color = "#FFFFFF"
+align = "center"
+valign = "middle"
+z = 6
+
+[[view.cinema.games.el]]
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+rect = { x = 0.165625, y = 0.133333, w = 0.66875, h = 0.529167 }
+fit = "contain"
+delay = 1
+z = 10
+
+[[view.cinema.games.el]]
+kind = "text"
+rect = { x = 0.09375, y = 0.683333, w = 0.8125, h = 0.0625 }
+text = "${game.name}"
+size = 0.039583
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+fit_text = "shrink"
+
+[[view.cinema.games.el]]
+kind = "rect"
+rect = { x = -0.015625, y = 0.754167, w = 1.03125, h = 0.154167 }
+fill = "$panel_mid"
+border = "$line"
+radius = 0.0
+z = 3
+
+[[view.cinema.games.el]]
+kind = "carousel"
+of = "games"
+axis = "horizontal"
+rect = { x = 0.0, y = 0.758333, w = 1.0, h = 0.145833 }
+visible = 7
+spacing = 0.13125
+loop = true
+z = 10
+opacity = 0.65
+item = { image = ["game.cover", "game.screenshot"], text = "${item.name}", font = "regular", size = 0.01875, color = "$ink", text_fill = "$nocover", wrap = true, radius = 0.010417, w = 0.0875, h = 0.120833 }
+selected = { scale = 1.12, opacity = 1, frame = { image = "images/quadro.png", slice = 12, scale = 1, box = 1.0 } }
+
+# ---------- Cover grid ----------
+[view.grid]
+name = "Cover grid"
+
+[[view.grid.systems.el]]
+kind = "image"
+src = "$wall"
+fit = "cover"
+
+[[view.grid.systems.el]]
+kind = "image"
+src = "images/trilho${skin}.png"
+fit = "stretch"
+opacity = "$trilho"
+z = 2
+
+[[view.grid.systems.el]]
+kind = "image"
+src = "images/laminas${skin}.png"
+fit = "stretch"
+opacity = "$laminas"
+z = 2
+
+[[view.grid.systems.el]]
+kind = "carousel"
+rect = { x = "$car_x", y = "$car_y", w = "$car_w", h = "$car_h" }
+of = "systems"
+axis = "$car_axis"
+visible = "$car_visible"
+spacing = "$car_spacing"
+loop = true
+repeat = true
+z = 10
+align = "right"
+valign = "bottom"
+item = { image = ["cards/${menu}/${system}.png", "cards/${menu}/${system.name}.png"], text = "${system.name}", font = "regular", size = 0.022917, color = "$ink", tint = "$ink", w = "$item_w", h = "$item_h" }
+selected = { scale = "$sel_scale", tint = "#FFFFFF", color = "#FFFFFF", margins = ["$margin", "$margin"], frame = { image = "images/foco-${menu}${skin}.png", slice = ["$s1", "$s2", "$s3", "$s4"], scale = 1, under = true } }
+
+[[view.grid.systems.el]]
+kind = "rect"
+rect = { x = 0.596875, y = 0.022917, w = 0.396875, h = 0.114583 }
+fill = "$name_fill"
+border = "$name_line"
+radius = 0.020833
+opacity = "$trilho"
+z = 15
+
+[[view.grid.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.029167, w = 0.4625, h = 0.0625 }
+text = "${system.name}"
+size = 0.047917
+fit_text = "shrink"
+opacity = "$trilho"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.grid.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.year} · ${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = false }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.grid.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = true }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.grid.systems.el]]
+kind = "status"
+rect = { x = 0.6875, y = 0.0125, w = 0.3, h = 0.05 }
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.grid.systems.el]]
+kind = "hints"
+rect = { x = 0.028125, y = 0.927083, w = 0.33125, h = 0.05 }
+align = "left"
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.grid.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.827083, w = 0.196875, h = 0.070833 }
+text = "${system.count}"
+size = 0.064583
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.grid.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.897917, w = 0.196875, h = 0.0375 }
+text = "JOGOS"
+size = 0.022917
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.grid.games.el]]
+kind = "image"
+src = "$wall_games"
+fit = "cover"
+
+[[view.grid.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.025, w = "$name_w", h = 0.079167 }
+fill = "$panel"
+border = "$line"
+radius = 0.020833
+z = 3
+
+[[view.grid.games.el]]
+kind = "text"
+rect = { x = 0.040625, y = 0.029167, w = "$name_tw", h = 0.070833 }
+text = "${system.name}"
+size = 0.035417
+color = "$ink"
+align = "left"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.grid.games.el]]
+kind = "status"
+rect = { x = 0.69375, y = 0.029167, w = 0.28125, h = 0.054167 }
+z = 20
+
+[[view.grid.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.grid.games.el]]
+kind = "hints"
+rect = { x = 0.03125, y = 0.925, w = 0.63125, h = 0.05 }
+align = "left"
+color = "$ink"
+z = 20
+
+[[view.grid.games.el]]
+kind = "rect"
+rect = { x = 0.825, y = 0.920833, w = 0.15625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.grid.games.el]]
+kind = "text"
+rect = { x = 0.83125, y = 0.922917, w = 0.14375, h = 0.054167 }
+text = "${list.index} / ${list.total}"
+size = 0.029167
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.grid.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.120833, w = 0.9625, h = 0.7 }
+fill = "$panel_soft"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.grid.games.el]]
+kind = "grid"
+of = "games"
+columns = 4
+rows = 2
+rect = { x = 0.034375, y = 0.1375, w = 0.93125, h = 0.666667 }
+spacing = 0.020833
+z = 10
+item = { image = ["game.cover", "game.screenshot"], text = "${item.name}", font = "regular", size = 0.027083, color = "$ink", text_fill = "$nocover", wrap = true, radius = 0.010417 }
+selected = { scale = 1.06, frame = { image = "images/quadro.png", slice = 12, scale = 1, box = 1.0 } }
+
+[[view.grid.games.el]]
+kind = "rect"
+rect = { x = 0.15625, y = 0.833333, w = 0.6875, h = 0.070833 }
+fill = "$panel"
+border = "$line"
+radius = 0.025
+z = 3
+
+[[view.grid.games.el]]
+kind = "text"
+rect = { x = 0.178125, y = 0.8375, w = 0.64375, h = 0.0625 }
+text = "${game.name}"
+size = 0.033333
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+# ---------- TV ----------
+[view.tv]
+name = "TV"
+
+[[view.tv.systems.el]]
+kind = "image"
+src = "$wall"
+fit = "cover"
+
+[[view.tv.systems.el]]
+kind = "image"
+src = "images/trilho${skin}.png"
+fit = "stretch"
+opacity = "$trilho"
+z = 2
+
+[[view.tv.systems.el]]
+kind = "image"
+src = "images/laminas${skin}.png"
+fit = "stretch"
+opacity = "$laminas"
+z = 2
+
+[[view.tv.systems.el]]
+kind = "carousel"
+rect = { x = "$car_x", y = "$car_y", w = "$car_w", h = "$car_h" }
+of = "systems"
+axis = "$car_axis"
+visible = "$car_visible"
+spacing = "$car_spacing"
+loop = true
+repeat = true
+z = 10
+align = "right"
+valign = "bottom"
+item = { image = ["cards/${menu}/${system}.png", "cards/${menu}/${system.name}.png"], text = "${system.name}", font = "regular", size = 0.022917, color = "$ink", tint = "$ink", w = "$item_w", h = "$item_h" }
+selected = { scale = "$sel_scale", tint = "#FFFFFF", color = "#FFFFFF", margins = ["$margin", "$margin"], frame = { image = "images/foco-${menu}${skin}.png", slice = ["$s1", "$s2", "$s3", "$s4"], scale = 1, under = true } }
+
+[[view.tv.systems.el]]
+kind = "rect"
+rect = { x = 0.596875, y = 0.022917, w = 0.396875, h = 0.114583 }
+fill = "$name_fill"
+border = "$name_line"
+radius = 0.020833
+opacity = "$trilho"
+z = 15
+
+[[view.tv.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.029167, w = 0.4625, h = 0.0625 }
+text = "${system.name}"
+size = 0.047917
+fit_text = "shrink"
+opacity = "$trilho"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.tv.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.year} · ${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = false }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.tv.systems.el]]
+kind = "text"
+rect = { x = 0.515625, y = 0.0875, w = 0.4625, h = 0.0375 }
+text = "${system.games}"
+size = 0.025
+upper = true
+opacity = "$trilho"
+when = { collection = true }
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.tv.systems.el]]
+kind = "status"
+rect = { x = 0.6875, y = 0.0125, w = 0.3, h = 0.05 }
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.tv.systems.el]]
+kind = "hints"
+rect = { x = 0.028125, y = 0.927083, w = 0.33125, h = 0.05 }
+align = "left"
+color = "$ink"
+opacity = "$laminas"
+z = 20
+
+[[view.tv.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.827083, w = 0.196875, h = 0.070833 }
+text = "${system.count}"
+size = 0.064583
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.tv.systems.el]]
+kind = "text"
+rect = { x = 0.78125, y = 0.897917, w = 0.196875, h = 0.0375 }
+text = "JOGOS"
+size = 0.022917
+opacity = "$laminas"
+color = "$ink"
+align = "right"
+z = 20
+shadow = { color = "$shadow", x = 0.002, y = 0.002 }
+
+[[view.tv.games.el]]
+kind = "image"
+src = "$wall_games"
+fit = "cover"
+
+[[view.tv.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.025, w = "$name_w", h = 0.079167 }
+fill = "$panel"
+border = "$line"
+radius = 0.020833
+z = 3
+
+[[view.tv.games.el]]
+kind = "text"
+rect = { x = 0.040625, y = 0.029167, w = "$name_tw", h = 0.070833 }
+text = "${system.name}"
+size = 0.035417
+color = "$ink"
+align = "left"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.tv.games.el]]
+kind = "status"
+rect = { x = 0.69375, y = 0.029167, w = 0.28125, h = 0.054167 }
+z = 20
+
+[[view.tv.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.tv.games.el]]
+kind = "hints"
+rect = { x = 0.03125, y = 0.925, w = 0.63125, h = 0.05 }
+align = "left"
+color = "$ink"
+z = 20
+
+[[view.tv.games.el]]
+kind = "rect"
+rect = { x = 0.825, y = 0.920833, w = 0.15625, h = 0.058333 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.tv.games.el]]
+kind = "text"
+rect = { x = 0.83125, y = 0.922917, w = 0.14375, h = 0.054167 }
+text = "${list.index} / ${list.total}"
+size = 0.029167
+color = "$ink"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[[view.tv.games.el]]
+kind = "rect"
+rect = { x = 0.540625, y = 0.120833, w = 0.440625, h = 0.775 }
+fill = "$panel"
+border = "$line"
+radius = 0.029167
+z = 3
+
+[[view.tv.games.el]]
+kind = "list"
+rect = { x = 0.553125, y = 0.1375, w = 0.415625, h = 0.741667 }
+row = 0.070833
+size = 0.027083
+color = "$ink"
+mark = "pill"
+scroll = "center"
+marquee = true
+cut = true
+z = 10
+selected = { height = 0.079167, fill = "#00000000", color = "#FFFFFF", frame = { image = "images/sel-pill${skin}.png", slice = 18 } }
+
+[[view.tv.games.el]]
+kind = "image"
+src = "images/tv${skin}.png"
+rect = { x = 0.01875, y = 0.170833, w = 0.5, h = 0.6 }
+fit = "stretch"
+z = 5
+
+[[view.tv.games.el]]
+kind = "text"
+rect = { x = 0.075, y = 0.416667, w = 0.3875, h = 0.083333 }
+text = "Sem imagem"
+size = 0.033333
+color = "#FFFFFF"
+align = "center"
+valign = "middle"
+z = 6
+fit_text = "shrink"
+
+[[view.tv.games.el]]
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+rect = { x = 0.05625, y = 0.279167, w = 0.425, h = 0.366667 }
+fit = "contain"
+delay = 1
+z = 8
+
+[[view.tv.games.el]]
+kind = "rect"
+rect = { x = 0.01875, y = 0.804167, w = 0.5, h = 0.091667 }
+fill = "$panel"
+border = "$line"
+radius = 0.025
+z = 3
+
+[[view.tv.games.el]]
+kind = "text"
+rect = { x = 0.03125, y = 0.8125, w = 0.475, h = 0.075 }
+text = "${game.year}   ${game.players.count|}"
+size = 0.029167
+color = "$soft"
+align = "center"
+valign = "middle"
+z = 20
+fit_text = "shrink"
+
+[vars]
+name_w = 0.3125
+name_tw = 0.26875
+musica = "music/bgm.ogg"
+menu = "trilho"
+trilho = 1
+laminas = 0
+car_x = 0.075
+car_y = 0.735417
+car_w = 0.85
+car_h = 0.235417
+car_axis = "horizontal"
+car_visible = 5
+car_spacing = 0.145313
+item_w = 0.13125
+item_h = 0.14125
+sel_scale = 1.666667
+margin = 0.04375
+s1 = 14
+s2 = 14
+s3 = 14
+s4 = 14
+skin = ""
+wall = "images/wallpaper.png"
+wall_games = "images/fundo-jogos.png"
+ink = "#1D3A78"
+soft = "#4A66A0"
+panel = "#F7FAFFE6"
+panel_soft = "#F7FAFFB8"
+panel_mid = "#F7FAFFD9"
+line = "#8FB0E6"
+nocover = "#FFFFFFF2"
+shadow = "#FFFFFFD0"
+shelf_a = "#FFFFFF"
+shelf_b = "#5C83C8"
+cine_line = "#C9DAF7"
+name_fill = "#00000000"
+name_line = "#00000000"
+c_background = "#E8F1FF"
+c_surface = "#F7FAFF"
+c_surface_elevated = "#FFFFFF"
+c_border = "#8FB0E6"
+c_badge = "#C9DAF7"
+c_text = "#14285A"
+c_text_secondary = "#1D3A78"
+c_muted = "#4A66A0"
+c_dim = "#7C93C0"
+c_accent = "#2D56A4"
+c_accent_text = "#FFFFFF"
+c_accent_text_secondary = "#DCE8FF"
+c_scrim = "#10204499"
+
+[system."3ds".vars]
+name_w = 0.253125
+name_tw = 0.209375
+
+[system."arcade".vars]
+name_w = 0.151562
+name_tw = 0.107813
+
+[system."arquivos".vars]
+name_w = 0.175
+name_tw = 0.13125
+
+[system."atari2600".vars]
+name_w = 0.207813
+name_tw = 0.164062
+
+[system."dreamcast".vars]
+name_w = 0.209375
+name_tw = 0.165625
+
+[system."famicom".vars]
+name_w = 0.178125
+name_tw = 0.134375
+
+[system."favorites".vars]
+name_w = 0.18125
+name_tw = 0.1375
+
+[system."fbneo".vars]
+name_w = 0.245312
+name_tw = 0.201563
+
+[system."gamegear".vars]
+name_w = 0.207813
+name_tw = 0.164062
+
+[system."gb".vars]
+name_w = 0.196875
+name_tw = 0.153125
+
+[system."gba".vars]
+name_w = 0.326562
+name_tw = 0.282813
+
+[system."gbc".vars]
+name_w = 0.276562
+name_tw = 0.232813
+
+[system."genesis".vars]
+name_w = 0.24375
+name_tw = 0.2
+
+[system."mame".vars]
+name_w = 0.153125
+name_tw = 0.109375
+
+[system."mastersystem".vars]
+name_w = 0.273438
+name_tw = 0.229687
+
+[system."megadrive".vars]
+name_w = 0.209375
+name_tw = 0.165625
+
+[system."modules".vars]
+name_w = 0.171875
+name_tw = 0.128125
+
+[system."moonlight".vars]
+name_w = 0.190625
+name_tw = 0.146875
+
+[system."n64".vars]
+name_w = 0.228125
+name_tw = 0.184375
+
+[system."nds".vars]
+name_w = 0.23125
+name_tw = 0.1875
+
+[system."neogeo".vars]
+name_w = 0.173437
+name_tw = 0.129688
+
+[system."nes".vars]
+name_w = 0.179688
+name_tw = 0.135937
+
+[system."ngp".vars]
+name_w = 0.279687
+name_tw = 0.235937
+
+[system."ngpc".vars]
+name_w = 0.359375
+name_tw = 0.315625
+
+[system."pcengine".vars]
+name_w = 0.19375
+name_tw = 0.15
+
+[system."pico-8".vars]
+name_w = 0.15625
+name_tw = 0.1125
+
+[system."pico8".vars]
+name_w = 0.15625
+name_tw = 0.1125
+
+[system."ports".vars]
+name_w = 0.13125
+name_tw = 0.0875
+
+[system."psp".vars]
+name_w = 0.342187
+name_tw = 0.298438
+
+[system."psx".vars]
+name_w = 0.217188
+name_tw = 0.173437
+
+[system."recent".vars]
+name_w = 0.278125
+name_tw = 0.234375
+
+[system."saturn".vars]
+name_w = 0.228125
+name_tw = 0.184375
+
+[system."scummvm".vars]
+name_w = 0.2125
+name_tw = 0.16875
+
+[system."sega32x".vars]
+name_w = 0.195312
+name_tw = 0.151562
+
+[system."segacd".vars]
+name_w = 0.176563
+name_tw = 0.132812
+
+[system."sfc".vars]
+name_w = 0.26875
+name_tw = 0.225
+
+[system."snes".vars]
+name_w = 0.270313
+name_tw = 0.226562
+
+[system."tools".vars]
+name_w = 0.128125
+name_tw = 0.084375
+
+[system."wonderswan".vars]
+name_w = 0.242188
+name_tw = 0.198437
+
+[system."wonderswancolor".vars]
+name_w = 0.321875
+name_tw = 0.278125
+
+[options.musica]
+name = { en = "Background music", pt_BR = "Música de fundo" }
+default = "ligada"
+order = ["ligada", "desligada"]
+choices.ligada = { name = { en = "On", pt_BR = "Ligada" } }
+choices.desligada = { name = { en = "Off", pt_BR = "Desligada" }, vars = { musica = "" } }
+
+[options.menu]
+name = { en = "Systems menu", pt_BR = "Menu de sistemas" }
+default = "laminas"
+order = ["laminas", "trilho"]
+choices.trilho = { name = { en = "Trilho", pt_BR = "Trilho" } }
+choices.laminas = { name = { en = "Lâminas", pt_BR = "Lâminas" }, vars = { menu = "laminas", trilho = 0, laminas = 1, car_x = 0.703125, car_y = 0.125, car_w = 0.296875, car_h = 0.6125, car_axis = "vertical", car_visible = 7, car_spacing = 0.0875, item_w = 0.212054, item_h = 0.066964, sel_scale = 1.4, margin = 0.029167, s1 = 45, s2 = 2, s3 = 2, s4 = 2 } }
+
+[options.style]
+name = "Style"
+default = "a"
+order = ["a", "b", "c", "d"]
+choices.a = { name = "1 Default" }
+choices.b = { name = "1 Dark", vars = { skin = "-dark", ink = "#DCE6FA", soft = "#93A3C6", panel = "#111624E6", panel_soft = "#111624B8", panel_mid = "#111624D9", line = "#46567C", nocover = "#1A2132F2", shadow = "#000000D0", shelf_a = "#C8D4EC", shelf_b = "#2E3C60", cine_line = "#46567C", c_background = "#090C14", c_surface = "#121724", c_surface_elevated = "#1A2132", c_border = "#4A5A80", c_badge = "#2A3450", c_text = "#E8EEFA", c_text_secondary = "#C4D1EC", c_muted = "#93A3C6", c_dim = "#6C7A9A", c_accent = "#5676B8", c_accent_text = "#FFFFFF", c_accent_text_secondary = "#DCE8FF", c_scrim = "#000000B0", wall = "images/wall-d1.png", wall_games = "images/wall-d1-jogos.png" } }
+choices.c = { name = "2 Light", vars = { skin = "", wall = "images/wall-l2.png", wall_games = "images/wall-l2-jogos.png", ink = "#1D3A78", soft = "#4A66A0", panel = "#F7FAFFE6", panel_soft = "#F7FAFFB8", panel_mid = "#F7FAFFD9", line = "#8FB0E6", nocover = "#FFFFFFF2", shadow = "#FFFFFFD0", shelf_a = "#FFFFFF", shelf_b = "#5C83C8", cine_line = "#C9DAF7", name_fill = "#F7FAFFE6", name_line = "#8FB0E6", c_background = "#E8F1FF", c_surface = "#F7FAFF", c_surface_elevated = "#FFFFFF", c_border = "#8FB0E6", c_badge = "#C9DAF7", c_text = "#14285A", c_text_secondary = "#1D3A78", c_muted = "#4A66A0", c_dim = "#7C93C0", c_accent = "#2D56A4", c_accent_text = "#FFFFFF", c_accent_text_secondary = "#DCE8FF", c_scrim = "#10204499" } }
+choices.d = { name = "2 Dark", vars = { skin = "-dark", ink = "#DCE6FA", soft = "#93A3C6", panel = "#111624E6", panel_soft = "#111624B8", panel_mid = "#111624D9", line = "#46567C", nocover = "#1A2132F2", shadow = "#000000D0", shelf_a = "#C8D4EC", shelf_b = "#2E3C60", cine_line = "#46567C", c_background = "#090C14", c_surface = "#121724", c_surface_elevated = "#1A2132", c_border = "#4A5A80", c_badge = "#2A3450", c_text = "#E8EEFA", c_text_secondary = "#C4D1EC", c_muted = "#93A3C6", c_dim = "#6C7A9A", c_accent = "#5676B8", c_accent_text = "#FFFFFF", c_accent_text_secondary = "#DCE8FF", c_scrim = "#000000B0", wall = "images/wall-d2.png", wall_games = "images/wall-d2-jogos.png" } }
+
+[sounds]
+boot = ""
+move = "sounds/move.wav"
+browse = "sounds/browse.wav"
+page = "sounds/page.wav"
+select = "sounds/select.wav"
+back = "sounds/back.wav"
+launch = "sounds/launch.wav"
+menu_open = "sounds/menu_open.wav"
+menu_close = "sounds/menu_close.wav"
+toggle = "sounds/toggle.wav"
+error = "sounds/error.wav"
+notice = "sounds/notice.wav"
+favorite = "sounds/favorite.wav"
