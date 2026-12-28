@@ -176,7 +176,7 @@ z = 20
 
 [[view.row.games.el]]
 kind = "rect"
-rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+rect = { x = 0.01875, y = 0.920833, w = 0.5625, h = 0.058333 }
 fill = "$panel"
 border = "$line"
 radius = 0.029167
@@ -412,7 +412,7 @@ z = 20
 
 [[view.full.games.el]]
 kind = "rect"
-rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+rect = { x = 0.01875, y = 0.920833, w = 0.5625, h = 0.058333 }
 fill = "$panel"
 border = "$line"
 radius = 0.029167
@@ -618,7 +618,7 @@ z = 20
 
 [[view.lista.games.el]]
 kind = "rect"
-rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+rect = { x = 0.01875, y = 0.920833, w = 0.5625, h = 0.058333 }
 fill = "$panel"
 border = "$line"
 radius = 0.029167
@@ -890,7 +890,7 @@ z = 20
 
 [[view.vitrine.games.el]]
 kind = "rect"
-rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+rect = { x = 0.01875, y = 0.920833, w = 0.5625, h = 0.058333 }
 fill = "$panel"
 border = "$line"
 radius = 0.029167
@@ -1162,7 +1162,7 @@ z = 20
 
 [[view.cinema.games.el]]
 kind = "rect"
-rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+rect = { x = 0.01875, y = 0.920833, w = 0.5625, h = 0.058333 }
 fill = "$panel"
 border = "$line"
 radius = 0.029167
@@ -1407,7 +1407,7 @@ z = 20
 
 [[view.grid.games.el]]
 kind = "rect"
-rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+rect = { x = 0.01875, y = 0.920833, w = 0.5625, h = 0.058333 }
 fill = "$panel"
 border = "$line"
 radius = 0.029167
@@ -1630,7 +1630,7 @@ z = 20
 
 [[view.tv.games.el]]
 kind = "rect"
-rect = { x = 0.01875, y = 0.920833, w = 0.515625, h = 0.058333 }
+rect = { x = 0.01875, y = 0.920833, w = 0.5625, h = 0.058333 }
 fill = "$panel"
 border = "$line"
 radius = 0.029167
